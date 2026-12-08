@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="900" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111722"/>
+      <stop offset="0.55" stop-color="#0A0E15"/>
+      <stop offset="1" stop-color="#070A0F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 540) rotate(90) scale(390)">
+      <stop stop-color="#C5FF4A" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#C5FF4A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="290" y1="300" x2="740" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F6F8"/>
+      <stop offset="0.5" stop-color="#D7E0E8"/>
+      <stop offset="1" stop-color="#9EAEBB"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#DFFF66"/>
+      <stop offset="1" stop-color="#A4F34C"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#FFFFFF" fill-opacity="0.055"/>
+    </pattern>
+    <linearGradient id="sheen" x1="512" y1="0" x2="512" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#grid)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#sheen)"/>
+  <circle cx="520" cy="540" r="390" fill="url(#glow)"/>
+  <g transform="translate(512 512) skewX(-4) translate(-512 -512)">
+    <path d="M282 344H742L282 680H742" stroke="#000000" stroke-opacity="0.38" stroke-width="126" stroke-linecap="square" stroke-linejoin="miter" transform="translate(0 16)"/>
+    <path d="M282 344H742L282 680H742" stroke="url(#steel)" stroke-width="126" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="678" y="726" width="116" height="54" rx="2" fill="url(#lime)"/>
+    <rect x="282" y="780" width="512" height="2" fill="#C5FF4A" fill-opacity="0.5"/>
+  </g>
+</svg>

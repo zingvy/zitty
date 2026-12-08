@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="150" y1="60" x2="880" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF7EE"/>
+      <stop offset="0.6" stop-color="#F1EADD"/>
+      <stop offset="1" stop-color="#E5DAC8"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 170) rotate(52) scale(720)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="290" y1="300" x2="740" y2="730" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B1E25"/>
+      <stop offset="1" stop-color="#0B0D12"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D8FF65"/>
+      <stop offset="1" stop-color="#8EF5A8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#light)"/>
+  <g transform="translate(512 512) skewX(-5) translate(-512 -512)">
+    <path d="M282 344H742L282 680H742" stroke="#7C6B50" stroke-opacity="0.13" stroke-width="138" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 16)"/>
+    <path d="M282 344H742L282 680H742" stroke="url(#ink)" stroke-width="138" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="676" y="724" width="118" height="60" rx="26" fill="url(#lime)"/>
+  </g>
+</svg>

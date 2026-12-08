@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="940" y2="1010" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071523"/>
+      <stop offset="0.55" stop-color="#081B2B"/>
+      <stop offset="1" stop-color="#102B2D"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 840) rotate(-38) scale(480)">
+      <stop stop-color="#FF8C62" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF8C62" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 512) scale(220)">
+      <stop stop-color="#DFFF63" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#DFFF63" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="210" y1="220" x2="810" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF2DF"/>
+      <stop offset="1" stop-color="#D7C7A9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#warm)"/>
+  <circle cx="512" cy="512" r="220" fill="url(#core)"/>
+  <!-- Three frames step back into the portal. -->
+  <g>
+    <rect x="190" y="210" width="644" height="644" rx="190" stroke="#02080D" stroke-opacity="0.45" stroke-width="58" transform="translate(8 16)"/>
+    <rect x="190" y="210" width="644" height="644" rx="190" stroke="url(#rim)" stroke-width="58"/>
+    <rect x="292" y="302" width="440" height="440" rx="138" stroke="#02080D" stroke-opacity="0.4" stroke-width="54" transform="translate(7 14)"/>
+    <rect x="292" y="302" width="440" height="440" rx="138" stroke="#FF8D66" stroke-width="54"/>
+    <rect x="380" y="380" width="264" height="264" rx="84" stroke="#03100E" stroke-opacity="0.35" stroke-width="48" transform="translate(6 12)"/>
+    <rect x="380" y="380" width="264" height="264" rx="84" stroke="#6DF5D2" stroke-width="48"/>
+    <rect x="446" y="446" width="132" height="132" rx="36" fill="#DFFF63"/>
+    <rect x="480" y="480" width="64" height="64" rx="12" fill="#081B2B" fill-opacity="0.78"/>
+  </g>
+  <!-- A connection enters the portal from the upper left. -->
+  <circle cx="168" cy="168" r="18" fill="#FF8D66"/>
+  <path d="M186 186L288 288" stroke="#F7EBD5" stroke-opacity="0.48" stroke-width="7" stroke-linecap="round"/>
+</svg>

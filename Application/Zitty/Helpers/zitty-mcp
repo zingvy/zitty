@@ -1,0 +1,32 @@
+#!/bin/bash
+#
+# zitty-mcp: the stdio MCP server command for agents. It relays the client's
+# stdin and stdout to the Zitty app that contains it, over the app's private
+# socket, opening Zitty in the background when it is not running.
+#
+#   claude mcp add zitty -- /Applications/Zitty.app/Contents/Resources/zitty-mcp
+
+set -u
+
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+APP="$(cd "$HERE/../.." && pwd)"
+BUNDLE_ID="${ZITTY_BUNDLE_ID:-$(/usr/bin/defaults read "$APP/Contents/Info" CFBundleIdentifier 2>/dev/null || echo sb.moe.zitty)}"
+SOCKET="${ZITTY_SOCKET:-$HOME/Library/Application Support/$BUNDLE_ID/agent.sock}"
+
+if ! /usr/bin/nc -U "$SOCKET" </dev/null >/dev/null 2>&1; then
+    /usr/bin/open -g -a "$APP" 2>/dev/null || /usr/bin/open -g -b "$BUNDLE_ID" 2>/dev/null
+    LIVE=0
+    for _ in $(seq 1 75); do
+        if /usr/bin/nc -U "$SOCKET" </dev/null >/dev/null 2>&1; then
+            LIVE=1
+            break
+        fi
+        sleep 0.2
+    done
+    if [ "$LIVE" -eq 0 ]; then
+        echo "Zitty's MCP server is not running. Open Zitty and turn on Settings › MCP › MCP server." >&2
+        exit 1
+    fi
+fi
+
+exec /usr/bin/nc -U "$SOCKET"
